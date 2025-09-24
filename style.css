@@ -1,0 +1,46 @@
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 3em;
+  text-shadow: 2px 2px 4px #aaa;
+}
+
+p {
+  color: #555;
+  font-size: 1.2em;
+}
+
+img {
+  width: 500px;       /* set a specific width */
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* soft shadow */
+  margin-top: 20px;    /* space above the image */
+}
+
+body {
+    background-color: powderblue; /* Sets the page background */
+}
+
+.jack {
+    color: blue;       /* Makes "Jack" blue */
+    font-weight: bold;  /* Makes "Jack" bold */
+    font-style: italic; /* Makes "Jack" italic */
+}
+
+a.video-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ff0000;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+a.video-link:hover {
+  background-color: #cc0000;
+}
